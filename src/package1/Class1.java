@@ -1,0 +1,13 @@
+package package1;
+
+public class Class1 {
+	private void method1() {
+	System.out.println("hello");
+	}
+	public static void main(String[] args) {
+		Class1 a = new Class1();
+		
+		a.method1();
+	}
+
+}
